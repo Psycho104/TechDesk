@@ -41,8 +41,8 @@ I documenti sono nella cartella `docs/`:
 
 - **ChatGPT:** usato per una prima stesura della proposta (problema, utenti, funzionalità, risorse, esclusioni).
 - **Claude:** usato per una revisione critica della bozza (punti ambigui, ruoli, permessi dell'assistente IA) e per una seconda stesura della proposta.
-- **Scelte nostre:** l'accesso dei clienti in sola lettura, il collegamento tra cliente e account tramite l'email dell'anagrafica e la scelta di tenere gli stati degli interventi uguali per personale e clienti.
-- **Proposte da Claude e confermate da noi:** il tecnico vede solo gli interventi assegnati a lui; i quattro stati dell'intervento (preso in carico, in lavorazione, in attesa di ricambi, completato).
+- **Scelte nostre:** l'accesso dei clienti in sola lettura, il collegamento tra cliente e account tramite l'email dell'anagrafica, i tecnici che vedono le assistenze aperte e ne scelgono una da avviare, e la scelta di tenere gli stati degli interventi uguali per personale e clienti.
+- **Proposte da Claude e confermate da noi:** i quattro stati dell'intervento (preso in carico, in lavorazione, in attesa di ricambi, completato).
 - Tutti i testi generati sono stati riletti e adattati da noi.
 
 ## Lavoro in coppia
