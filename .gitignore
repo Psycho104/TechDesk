@@ -1,0 +1,17 @@
+# Build
+backend/target/
+backend/build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Segreti: mai nel repository
+.env
+*.env
+backend/src/main/resources/application-local.properties
